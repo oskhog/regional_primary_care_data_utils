@@ -1,0 +1,22 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+
+# Data files
+*.sas7bdat
+*.csv
+*.tsv
+
+# Mac
+.DS_Store
+
+# Archives
+*.zip
+
+# Generated outputs
+Data_Dictionary.xlsx
+Change_Log.xlsx
